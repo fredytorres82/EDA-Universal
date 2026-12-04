@@ -17,7 +17,7 @@ Si algo se daña, vuelve a copiar este archivo desde GitHub.
 # 1. TEXTOS DE LA APP
 # ---------------------------------------------------------------------------
 TITULO = "Mi análisis de ventas"
-ICONO = "🛒"  # emoji que aparece en el título y en la pestaña del navegador
+ICONO = "🛒"
 SUBTITULO = (
     "Carga un archivo, diagnostica su calidad, límpialo paso a paso viendo el código "
     "pandas de cada acción y explóralo con filtros, tablas dinámicas y gráficos interactivos."
@@ -27,59 +27,50 @@ PIE_DE_PAGINA = "Mi análisis de ventas · Streamlit + pandas + Plotly"
 # ---------------------------------------------------------------------------
 # 2. TIPOGRAFÍA
 # ---------------------------------------------------------------------------
-# Nombre de una fuente de Google Fonts (https://fonts.google.com), por ejemplo:
-# "Inter", "Poppins", "Roboto", "Montserrat", "Nunito", "Lato"
 FUENTE = "Poppins"
-TAMANO_TEXTO_GRAFICOS = 13  # tamaño de letra dentro de los gráficos
+TAMANO_TEXTO_GRAFICOS = 13
 
 # ---------------------------------------------------------------------------
 # 3. COLORES GENERALES
 # ---------------------------------------------------------------------------
-# ¿Tema oscuro? Pon True y cambia también los colores de abajo a tonos oscuros
-# (fondo y tarjetas oscuros, texto y títulos claros).
 MODO_OSCURO = True
 
-COLOR_FONDO = "#101A1B"           # fondo de toda la página
-COLOR_TARJETAS = "#1A2929"        # fondo de métricas, gráficos y barra lateral
-COLOR_BORDES = "#294441"          # líneas alrededor de las tarjetas
-COLOR_TEXTO = "#E2F3EF"           # texto normal de toda la app
-COLOR_TITULOS = "#F0FFFA"         # títulos de cada sección
-COLOR_TEXTO_SECUNDARIO = "#91B8AE"  # descripciones y textos pequeños
-COLOR_PRINCIPAL = "#10B981"       # botones, pestaña activa y detalles
+COLOR_FONDO = "#111827"
+COLOR_TARJETAS = "#1F2937"
+COLOR_BORDES = "#374151"
+COLOR_TEXTO = "#E5E7EB"
+COLOR_TITULOS = "#F9FAFB"
+COLOR_TEXTO_SECUNDARIO = "#9CA3AF"
+COLOR_PRINCIPAL = "#60A5FA"
 
 # ---------------------------------------------------------------------------
 # 4. ENCABEZADO (el banner grande de arriba)
 # ---------------------------------------------------------------------------
-# Es un degradado de 3 colores: inicio → centro → final
-ENCABEZADO_COLOR_1 = "#064E3B"
-ENCABEZADO_COLOR_2 = "#047F72"
-ENCABEZADO_COLOR_3 = "#0D9488"
-ENCABEZADO_COLOR_TEXTO = "#FFFFFF"
+ENCABEZADO_COLOR_1 = "#172554"
+ENCABEZADO_COLOR_2 = "#1E40AF"
+ENCABEZADO_COLOR_3 = "#2563EB"
+ENCABEZADO_COLOR_TEXTO = "#F9FAFB"
 
 # ---------------------------------------------------------------------------
 # 5. FORMA
 # ---------------------------------------------------------------------------
-REDONDEO = 18  # qué tan redondeadas son las esquinas (0 = cuadradas, 30 = muy redondas)
-SOMBRAS = True  # True = tarjetas con sombra · False = diseño plano
+REDONDEO = 16
+SOMBRAS = True
 
 # ---------------------------------------------------------------------------
 # 6. COLORES DE LOS GRÁFICOS
 # ---------------------------------------------------------------------------
-# Colores para las categorías, en orden (1.ª categoría, 2.ª, 3.ª…).
-# Deja al menos 8 colores y procura que se distingan bien entre sí.
 PALETA = [
-    "#10B981",  # Verde esmeralda
-    "#22D3EE",  # Turquesa
-    "#F59E0B",  # Ámbar
-    "#A78BFA",  # Violeta
-    "#F472B6",  # Rosa
-    "#60A5FA",  # Azul
-    "#FB7185",  # Coral
-    "#D4D4D8"   # Gris claro
+    "#60A5FA",
+    "#22D3EE",
+    "#A78BFA",
+    "#F472B6",
+    "#FBBF24",
+    "#34D399",
+    "#FB7185",
+    "#D1D5DB"
 ]
 
-# Escala para valores de menor a mayor (del más claro al más oscuro)
-SECUENCIAL = ["#D1FAE5", "#A7F3D0", "#6EE7B7", "#34D399", "#10B981", "#047857", "#064E3B"]
+SECUENCIAL = ["#DBEAFE", "#BFDBFE", "#93C5FD", "#60A5FA", "#3B82F6", "#2563EB", "#1E3A8A"]
 
-# Escala para correlaciones: negativo → cero → positivo
-DIVERGENTE = ["#F87171", "#FCA5A5", "#374151", "#5EEAD4", "#0F766E"]
+DIVERGENTE = ["#EF4444", "#FCA5A5", "#374151", "#93C5FD", "#2563EB"]
